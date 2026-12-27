@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 860" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#18202b">
+<rect width="1260" height="860" fill="#fff"/>
+<text x="30" y="38" font-size="22" text-anchor="start" fill="#18202b" font-weight="700">Computer da spinning: schema dei collegamenti</text>
+<text x="30" y="62" font-size="14" text-anchor="start" fill="#5b6675">Scheda ESP32-2432S028 (display 2,8") + modulo ECG AD8232 + sensore di pedalata + power bank</text>
+<rect x="420" y="110" width="330" height="420" rx="10" fill="#fff6d6" stroke="#b98900" stroke-width="1.6"/>
+<text x="585" y="140" font-size="16" text-anchor="middle" fill="#18202b" font-weight="700">SCHEDA ESP32-2432S028</text>
+<text x="585" y="160" font-size="12" text-anchor="middle" fill="#5b6675">connettori sul retro (passo 1,25 mm)</text>
+<rect x="630" y="185" width="120" height="160" rx="10" fill="#fffdf5" stroke="#b98900" stroke-width="1.6"/>
+<text x="690" y="206" font-size="14" text-anchor="middle" fill="#18202b" font-weight="700">CN1</text>
+<rect x="744" y="224" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="736" y="235" font-size="13" text-anchor="end" fill="#18202b">3.3V</text>
+<rect x="744" y="254" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="736" y="265" font-size="13" text-anchor="end" fill="#18202b">IO27</text>
+<rect x="744" y="284" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="736" y="295" font-size="13" text-anchor="end" fill="#18202b">IO22</text>
+<rect x="744" y="314" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="736" y="325" font-size="13" text-anchor="end" fill="#18202b">GND</text>
+<rect x="630" y="375" width="120" height="130" rx="10" fill="#fffdf5" stroke="#b98900" stroke-width="1.6"/>
+<text x="690" y="396" font-size="14" text-anchor="middle" fill="#18202b" font-weight="700">P3</text>
+<rect x="744" y="409" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="736" y="420" font-size="13" text-anchor="end" fill="#9aa3ae">IO21</text>
+<rect x="744" y="434" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="736" y="445" font-size="13" text-anchor="end" fill="#9aa3ae">IO22</text>
+<rect x="744" y="459" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="736" y="470" font-size="13" text-anchor="end" fill="#18202b">IO35</text>
+<rect x="744" y="484" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="736" y="495" font-size="13" text-anchor="end" fill="#18202b">GND</text>
+<rect x="414" y="294" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="434" y="305" font-size="13" text-anchor="start" fill="#18202b">USB-C o micro</text>
+<rect x="960" y="360" width="190" height="250" rx="10" fill="#fdecec" stroke="#b33" stroke-width="1.6"/>
+<text x="1055" y="386" font-size="15" text-anchor="middle" fill="#18202b" font-weight="700">MODULO AD8232</text>
+<rect x="954" y="404" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="974" y="415" font-size="13" text-anchor="start" fill="#18202b">3.3V</text>
+<rect x="954" y="434" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="974" y="445" font-size="13" text-anchor="start" fill="#18202b">GND</text>
+<rect x="954" y="464" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="974" y="475" font-size="13" text-anchor="start" fill="#18202b">OUTPUT</text>
+<rect x="954" y="494" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="974" y="505" font-size="13" text-anchor="start" fill="#9aa3ae">LO-  libero</text>
+<rect x="954" y="519" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="974" y="530" font-size="13" text-anchor="start" fill="#9aa3ae">LO+  libero</text>
+<rect x="954" y="544" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="974" y="555" font-size="13" text-anchor="start" fill="#9aa3ae">SDN  libero</text>
+<rect x="1144" y="434" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="1136" y="445" font-size="13" text-anchor="end" fill="#18202b">RA</text>
+<rect x="1144" y="484" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="1136" y="495" font-size="13" text-anchor="end" fill="#18202b">LA</text>
+<rect x="1144" y="534" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="1136" y="545" font-size="13" text-anchor="end" fill="#18202b">RL</text>
+<polyline points="756,230 860,230 860,410 954,410" fill="none" stroke="#d32f2f" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="756,320 830,320 830,440 954,440" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="756,465 800,465 800,470 954,470" fill="none" stroke="#1f6fd1" stroke-width="3" stroke-linejoin="round"/>
+<rect x="960" y="110" width="250" height="120" rx="10" fill="#eaf3ff" stroke="#1f6fd1" stroke-width="1.6"/>
+<text x="1085" y="136" font-size="15" text-anchor="middle" fill="#18202b" font-weight="700">SENSORE DI PEDALATA</text>
+<text x="1085" y="156" font-size="12" text-anchor="middle" fill="#5b6675">contatto reed, 2 fili, senza polarità</text>
+<rect x="954" y="179" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="974" y="190" font-size="13" text-anchor="start" fill="#18202b">filo A</text>
+<rect x="954" y="206" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="974" y="217" font-size="13" text-anchor="start" fill="#18202b">filo B</text>
+<polyline points="756,260 900,260 900,185 954,185" fill="none" stroke="#2e8b57" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="830,320 830,340 925,340 925,212 954,212" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="830" cy="320" r="5" fill="#222"/>
+<path d="M790 230 V236 M790 254 V260" stroke="#2e8b57" stroke-width="3"/><rect x="783" y="235" width="14" height="20" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<circle cx="790" cy="230" r="5" fill="#d32f2f"/>
+<circle cx="790" cy="260" r="5" fill="#2e8b57"/>
+<text x="768" y="212" font-size="12" text-anchor="start" fill="#18202b">R1 10 kΩ</text>
+<path d="M812 260 V284 M800 284 H824 M800 291 H824 M812 291 V320" stroke="#18202b" stroke-width="2.4" fill="none"/>
+<circle cx="812" cy="260" r="5" fill="#2e8b57"/>
+<circle cx="812" cy="320" r="5" fill="#222"/>
+<text x="760" y="346" font-size="12" text-anchor="start" fill="#18202b">C1 100 nF</text>
+<rect x="960" y="640" width="250" height="195" rx="10" fill="#eef8f0" stroke="#2e8b57" stroke-width="1.6"/>
+<text x="1085" y="664" font-size="15" text-anchor="middle" fill="#18202b" font-weight="700">MANOPOLE</text>
+<text x="1085" y="682" font-size="12" text-anchor="middle" fill="#5b6675">2 cavi da 2 fili</text>
+<rect x="1198" y="702" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="1190" y="713" font-size="13" text-anchor="end" fill="#18202b">destra, filo 1</text>
+<rect x="1198" y="730" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="1190" y="741" font-size="13" text-anchor="end" fill="#18202b">destra, filo 2</text>
+<rect x="1198" y="770" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="1190" y="781" font-size="13" text-anchor="end" fill="#18202b">sinistra, filo 1</text>
+<rect x="1198" y="798" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="1190" y="809" font-size="13" text-anchor="end" fill="#18202b">sinistra, filo 2</text>
+<polyline points="1156,440 1228,440 1228,708 1210,708" fill="none" stroke="#8e44ad" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1156,490 1220,490 1220,776 1210,776" fill="none" stroke="#d9730d" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1156,540 1240,540 1240,804 1210,804" fill="none" stroke="#0097a7" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1240,736 1210,736" fill="none" stroke="#0097a7" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="1240" cy="736" r="5" fill="#0097a7"/>
+<rect x="420" y="375" width="130" height="110" rx="10" fill="#fffdf5" stroke="#b98900" stroke-width="1.6"/>
+<text x="485" y="396" font-size="14" text-anchor="middle" fill="#18202b" font-weight="700">P1</text>
+<rect x="414" y="414" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="434" y="425" font-size="13" text-anchor="start" fill="#18202b">VIN (5 V)</text>
+<rect x="414" y="439" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="434" y="450" font-size="13" text-anchor="start" fill="#9aa3ae">TX, RX</text>
+<rect x="414" y="464" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="434" y="475" font-size="13" text-anchor="start" fill="#18202b">GND</text>
+<rect x="40" y="380" width="220" height="120" rx="10" fill="#eef0f4" stroke="#5b6675" stroke-width="1.6"/>
+<text x="150" y="404" font-size="15" text-anchor="middle" fill="#18202b" font-weight="700">POWER BANK</text>
+<rect x="254" y="434" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="246" y="445" font-size="13" text-anchor="end" fill="#18202b">rosso, 5 V</text>
+<rect x="254" y="464" width="12" height="12" fill="#fff" stroke="#18202b" stroke-width="1.6"/>
+<text x="246" y="475" font-size="13" text-anchor="end" fill="#18202b">nero, GND</text>
+<text x="150" y="424" font-size="12" text-anchor="middle" fill="#5b6675">cavo USB-A tagliato</text>
+<polyline points="266,440 340,440 340,420 414,420" fill="none" stroke="#d32f2f" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="266,470 414,470" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<text x="434" y="250" font-size="12" text-anchor="start" fill="#5b6675">USB: solo per caricare</text>
+<text x="434" y="266" font-size="12" text-anchor="start" fill="#5b6675">il firmware, con P1</text>
+<text x="434" y="282" font-size="12" text-anchor="start" fill="#5b6675">scollegato</text>
+<rect x="30" y="560" width="800" height="270" rx="10" fill="#fafbfc" stroke="#5b6675" stroke-width="1.6"/>
+<text x="50" y="588" font-size="16" text-anchor="start" fill="#18202b" font-weight="700">Da sapere prima di collegare</text>
+<text x="50" y="616" font-size="13.5" text-anchor="start" fill="#18202b">1. Usa le manopole solo con alimentazione a batteria: mai con la scheda collegata a PC o caricatore da rete.</text>
+<text x="50" y="642" font-size="13.5" text-anchor="start" fill="#18202b">2. Un filo della mano destra va su RA, uno della sinistra su LA; gli altri due vanno insieme su RL.</text>
+<text x="50" y="668" font-size="13.5" text-anchor="start" fill="#18202b">3. Mai USB e P1 insieme. Controlla la polarità di P1 col tester: se la inverti, la scheda si rompe.</text>
+<text x="50" y="694" font-size="13.5" text-anchor="start" fill="#18202b">4. IO27 e IO35 accettano al massimo 3,3 V: il reed va solo verso GND, mai verso 5 V.</text>
+<text x="50" y="720" font-size="13.5" text-anchor="start" fill="#18202b">5. R1 e C1 sono consigliati (cavo lungo); il firmware attiva comunque la resistenza interna.</text>
+<text x="50" y="746" font-size="13.5" text-anchor="start" fill="#18202b">6. IO21 e IO22 restano liberi. IO21 comanda la retroilluminazione: non collegarlo a nulla.</text>
+<text x="50" y="772" font-size="13.5" text-anchor="start" fill="#18202b">7. L'ordine dei piedini sui connettori va letto sulla serigrafia della scheda, non su questo disegno.</text>
+<text x="50" y="798" font-size="13.5" text-anchor="start" fill="#18202b">8. Tieni i fili RA/LA/RL corti, intrecciati e lontani dall'antenna dell'ESP32.</text>
+</svg>
