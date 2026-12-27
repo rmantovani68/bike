@@ -31,6 +31,15 @@ int main(int c, char** v) {
   { int16_t ti[256]; for (int i = 0; i < 256; i++) ti[i] = i % 45 == 10 ? 1000 : 0; in.traccia = ti; in.battiti = 24; in.durataUs = 1000; passo(); foto("sensori"); in.disturbo = true; in.contatto = false; in.fc = 0; passo(); foto("sensori_disturbo"); in.disturbo = false; in.contatto = true; in.fc = 83; in.traccia = tr; }
   tocca(160, 215); if (a.imp.aImpulsi) { puts("ERRORE scelta sensore"); err++; } foto("sensori_ad8232"); tocca(160, 215); if (!a.imp.aImpulsi) { puts("ERRORE scelta sensore 2"); err++; } tocca(20, 17); tocca(240, 130); ATTESA(CALIBRA); in.impulsi += 41; passo(); foto("taratura"); tocca(238, 208); ATTESA(IMPOSTA); if (a.imp.impulsi < 4 || a.imp.impulsi > 4.2) { printf("ERRORE taratura %.2f\n", a.imp.impulsi); err++; }
   passo(3000); tocca(50, 215); foto("esporta"); tocca(240, 170); ATTESA(WIFI); foto("wifi"); tocca(160, 85); ATTESA(TASTIERA); foto("tastiera_wifi");
+  // sospensione: un allenamento finito e non ancora salvato non va perso; uno scartato, gia' salvato o sotto il minuto non si salva
+  tocca(40, 218); ATTESA(WIFI); tocca(20, 17); tocca(20, 17); ATTESA(UTENTI); tocca(50, 90); ATTESA(MENU);
+  { auto finita = [&](int sec) { tocca(100, 72); ATTESA(CORSA); pedala(sec, 80, 120); tocca(270, 20); tocca(220, 140); ATTESA(FINE); };
+    auto conta = [&](size_t n, const char* q) { if (a.storico(1).size() != n) { printf("ERRORE sospensione, %s: %d allenamenti, attesi %d\n", q, (int)a.storico(1).size(), (int)n); err++; } };
+    const size_t n = a.storico(1).size();
+    finita(70); u.salvaSeInCorso(); conta(n + 1, "riepilogo"); u.salvaSeInCorso(); conta(n + 1, "gia' salvato"); passo(); tocca(160, 208); ATTESA(MENU);
+    finita(70); tocca(50, 208); ATTESA(CONFERMA); u.salvaSeInCorso(); conta(n + 2, "domanda Scartare"); ATTESA(FINE); passo(); tocca(160, 208); ATTESA(MENU);
+    finita(70); tocca(50, 208); tocca(230, 180); ATTESA(MENU); u.salvaSeInCorso(); conta(n + 2, "scartato");
+    finita(30); u.salvaSeInCorso(); conta(n + 2, "sotto il minuto"); }
   // tocchi casuali: nessun blocco o accesso fuori limite (compilare con -fsanitize)
   srand(3); for (int i = 0; i < 60000; i++) { if (rand() % 3 == 0) in.impulsi++; in.rpm = rand() % 130; in.fc = rand() % 4 ? 60 + rand() % 140 : 0; in.tocco = rand() % 2; in.tx = rand() % 320; in.ty = rand() % 240; in.ms += rand() % 8000; U->fotogramma(in); }
   printf("simulazione: %d errori\n", err); return err ? 1 : 0;

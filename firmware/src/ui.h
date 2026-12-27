@@ -27,7 +27,7 @@ class UI {
   static void tavolozza(lgfx::LGFX_Sprite& s);
   void fotogramma(const Ingressi& in);
   bool inAllenamento() const { return sch_ == CORSA && !ses.pausa && !ses.autoPausa(); }
-  void salvaSeInCorso();            // chiamata prima della sospensione
+  void salvaSeInCorso();            // prima della sospensione: salva anche un allenamento finito e non ancora salvato
   enum Schermata { UTENTI, MENU, LIBERI, PROGRAMMI, DETT_PROG, CORSA, FINE, STORICO, DETT_ST, PROFILO, INTERVALLI, IMPOSTA, SENSORI, WIFI, CALIBRA, TASTIERA, CONFERMA };
   Schermata schermata() const { return sch_; }
   Sessione ses;

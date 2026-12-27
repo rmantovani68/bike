@@ -152,7 +152,9 @@ void UI::dIntervalli() {
 // ---------------------------------------------------------------- allenamento
 void UI::avvia(Modo m, int ob, int pr) { ses.avvia(u, m, ob, pr, ar.imp.metri); salvato = false; ultimoSec = -1; avvisoFc = 0; sch_ = CORSA; prec = in.ms; impPrec = in.impulsi; }
 void UI::salvaSeInCorso() {
-  if (sch_ == CORSA && ses.sec >= 60) { rie = ses.riepilogo(in.ora); if (ar.aggiungi(u.id, rie)) { salvato = true; sch_ = FINE; } }
+  const bool daSalvare = sch_ == FINE || (sch_ == CONFERMA && tornaC == FINE);   // finito, ma senza risposta a Salva o Scarta
+  if (sch_ == CORSA) rie = ses.riepilogo(in.ora); else if (!daSalvare || salvato) return;
+  if (rie.sec >= 60 && ar.aggiungi(u.id, rie)) { salvato = true; sch_ = FINE; }
 }
 void UI::dCorsa() {
   const float dt = (in.ms - prec) / 1000.0f; const float giri = (in.impulsi - impPrec) / ar.imp.impulsi;

@@ -19,6 +19,9 @@
 | 3 connettori uguali a quelli del computer attuale | per non tagliare i cavi della bici |
 
 Perché il power bank e non le 18650: ha già carica e protezione, non richiede saldature sulle celle e tiene isolate dalla rete le piastre che tocchi con le mani.
+**Attenzione allo spegnimento automatico:** molti power bank si spengono da soli quando il consumo è basso, soprattutto con la scheda in sospensione.
+In quel caso pedalare non la risveglia: premi il tasto del power bank. Se si spegne anche mentre pedali, serve un modello con modalità per bassi consumi ("low current" o "trickle").
+
 **Non usare le manopole mentre la scheda è collegata a un PC o a un caricatore da parete.**
 
 ## 1. Riconoscere i cavi della bici
@@ -72,7 +75,8 @@ La scheda va montata capovolta, con P3, CN1 e microSD in alto. Il firmware ne ti
 - Fino a 6 utenti, ognuno con età, peso, FC massima, intervalli personali e storico (ultimi 200 allenamenti).
 - Pedalata libera; obiettivo di tempo, distanza, calorie o zona cardiaca; 6 programmi più uno personalizzabile.
 - Cadenza, battito con zona colorata, velocità, distanza, calorie, avviso di FC alta (oltre il 95% della massima).
-- Pausa automatica da fermo; schermo attenuato dopo 2 minuti; sospensione dopo 10 minuti con salvataggio, risveglio pedalando.
+- Pausa automatica da fermo; schermo attenuato dopo 2 minuti; sospensione dopo 10 minuti, risveglio pedalando.
+- Prima della sospensione salva da solo l'allenamento in corso o finito, se dura almeno un minuto e non lo hai scartato.
 - Esportazione in CSV su microSD (FAT32), un file per utente.
 
 ## Limiti

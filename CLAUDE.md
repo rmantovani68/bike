@@ -39,7 +39,8 @@ python3 schema/genera_collegamenti.py && convert schema/schema_collegamenti.svg 
 python3 schema/genera_schedina_originale.py && convert schema/schema_schedina_originale.svg schema/schema_schedina_originale.png
 ```
 
-- PlatformIO non è installato nel sistema. Il simulatore richiede `libsdl2-dev` e LovyanGFX, che scarica `pio`.
+- `pio` non è nel PATH: usa `~/.platformio/penv/bin/pio`. Compilatore e framework stanno in `~/.platformio`, comuni a tutti i progetti; `firmware/.pio/` è rigenerabile ed esclusa da git.
+- Il simulatore richiede `libsdl2-dev` (non installato al 27 dicembre 2026) e LovyanGFX, che scarica `pio`. Senza installarlo: estrai i pacchetti in una cartella temporanea e imposta `SDL_FLAGS` e `SDL_LIB`.
 - Dopo una modifica al firmware: prove della logica e compilazione di `cyd`, `cyd_st7789` e `cyd_ili9341`. Se tocchi `ui.*`, anche il simulatore, e guarda le immagini.
 
 ## Hardware
